@@ -70,11 +70,3 @@ npm run preview
 ```
 
 > Importante: el flujo solo funcionara si `CLIENT_ID` corresponde a un OAuth client configurado con el mismo origen que la app (localhost o dominio desplegado).
-
-## Buenas practicas y posibles mejoras
-- Guardar el token en memoria evita exponerlo en storage, pero impide operaciones en background. Una mejora posible es crear un backend para intercambiar un authorization code por tokens y manejarlos de forma segura (PKCE + refresh tokens).
-- Agregar paginacion/ordenamiento a la lista de Drive o permitir descargar cada archivo via `files/{fileId}?alt=media`.
-- Incluir pruebas unitarias para `formatDate`, `getFileIcon` y la logica de manejo de errores.
-- Añadir un modo "auditoria" que registre cuando se solicitan scopes adicionales.
-
-Con estos puntos deberias poder explicar el alcance del TP, los roles de cada archivo y como se aplica OAuth 2.0 en el proyecto.
